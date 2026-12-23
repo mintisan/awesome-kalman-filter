@@ -47,6 +47,7 @@ A curated list of awesome libraries, projects, tutorials, papers, and other reso
 - [Kalman Filter from the Ground Up](https://www.kalmanfilter.net/default.aspx)
 - [Kalman Filter Made Easy](https://thekalmanfilter.com/kalman-filter-made-easy-ebook/)
 - [Unscented Kalman Filter Made Easy](https://thekalmanfilter.com/unscented-kalman-filter-made-easy/)
+- [The Field Guide to Non-Visual Motion Tracking](https://abduallahmohamed.com/nvmt/)
 - [Introduction and Implementations of the Kalman Filter](https://www.intechopen.com/books/7466)
   - [Introduction to Kalman Filter and Its Applications](https://www.intechopen.com/chapters/63164)
 
@@ -128,6 +129,7 @@ A curated list of awesome libraries, projects, tutorials, papers, and other reso
 - [pykalman/pykalman](https://github.com/pykalman/pykalman) : Kalman Filter, Smoother, and EM Algorithm for Python | Python | ![Github stars](https://img.shields.io/github/stars/pykalman/pykalman.svg)
 - [milsto/robust-kalman](https://github.com/milsto/robust-kalman) : Robust Kalman filter with adaptive noise statistics estimation. | Python | ![Github stars](https://img.shields.io/github/stars/milsto/robust-kalman.svg)
 - [shkolnick-kun/yafl](https://github.com/shkolnick-kun/yafl) : Yet Another Filtering Library for embedded systems C/Python | ![Github stars](https://img.shields.io/github/stars/shkolnick-kun/yafl.svg)
+- [abduallahmohamed/nvmt](https://github.com/abduallahmohamed/nvmt) : Kalman-filter tracker for IMU, GPS, compass and wheel sensors, with multirate and delayed measurements. Companion code to the book 'The Field Guide to Non-Visual Motion Tracking'.
 
 ### Matlab
 
