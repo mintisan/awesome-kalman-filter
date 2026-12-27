@@ -12,7 +12,7 @@ A curated list of awesome libraries, projects, tutorials, papers, and other reso
   - [Book](#book)
   - [Paper](#paper)
     - [Classical](#classical)
-    - [Implementation](#implementtion)
+    - [Implementation](#implementation)
     - [Survey](#survey)
     - [PaperWithCode](#paperwithcode)
   - [Code](#code)
